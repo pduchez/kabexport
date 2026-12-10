@@ -55,6 +55,6 @@ Estos puntos siguen pendientes de confirmar con KAB EXPORT.
 - Municipio: la ficha dice «norte de Cobán» (las coordenadas y un documento municipal de Cobán lo ubican ahí). Confirmar, y revisar si la tarjeta «Chisec» de Productores debe seguir mencionando cardamomo orgánico familiar.
 - Visita de Jason Hunt: la ficha dice que incluyó Nimlajacoc (11-nov-2026), porque una foto de su llegada coincide con la del correo de Nimlajacoc. Confirmar.
 - Copia del certificado orgánico vigente, para publicarla en la ficha.
-- Familias productoras, área de cardamomo, número de matas, cardamomo seco por temporada, capacidad de secado por tanda y meses de cosecha.
+- Familias productoras, área de cardamomo, número de matas, producción total de cardamomo seco por temporada y capacidad de secado por tanda. (La oferta para KAB EXPORT y la temporada ya están confirmadas: ver DATOS-CONFIRMADOS.md.)
 - Perfiles de productores, cada uno con su consentimiento (ver COMUNIDADES.md).
 - Consentimiento de las personas que aparecen en las fotos de cosecha y secado; una foto con el rostro visible quedó fuera hasta tenerlo.

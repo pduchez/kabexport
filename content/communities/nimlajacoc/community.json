@@ -1,7 +1,7 @@
 {
   "slug": "nimlajacoc",
   "name": "Nimlajacoc",
-  "updated": "2026-11-16",
+  "updated": "2026-12-10",
   "field_record": {"en": "November 2026", "es": "noviembre de 2026"},
   "crops": ["cardamom"],
   "place": {
@@ -127,12 +127,13 @@
   "figures": [
     {"label": {"en": "Main crop", "es": "Cultivo principal"}, "value": {"en": "Green cardamom", "es": "Cardamomo verde"}, "note": {"en": "Elettaria cardamomum", "es": "Elettaria cardamomum"}},
     {"label": {"en": "Processing", "es": "Proceso"}, "value": {"en": "Dried at origin", "es": "Secado en origen"}, "note": {"en": "In the producers' own facility", "es": "En el beneficio de los productores"}},
+    {"label": {"en": "Supply to KAB EXPORT", "es": "Oferta para KAB EXPORT"}, "value": {"en": "Up to 400 quintals a year", "es": "Hasta 400 quintales al año"}, "note": {"en": "Mixed-grade cardamom · 40,000 lb (about 18.1 t)", "es": "Cardamomo mixto · 40,000 lb (unas 18.1 t)"}},
+    {"label": {"en": "Supply season", "es": "Temporada de entrega"}, "value": {"en": "October to May", "es": "Octubre a mayo"}, "note": {"en": "No deliveries outside these months", "es": "No hay entregas fuera de esos meses"}},
     {"label": {"en": "Producing families", "es": "Familias productoras"}, "value": null},
     {"label": {"en": "Area under cardamom", "es": "Área de cardamomo"}, "value": null},
     {"label": {"en": "Cardamom plants", "es": "Matas de cardamomo"}, "value": null},
     {"label": {"en": "Dried cardamom per season", "es": "Cardamomo seco por temporada"}, "value": null},
-    {"label": {"en": "Drying capacity per batch", "es": "Capacidad de secado por tanda"}, "value": null},
-    {"label": {"en": "Harvest months", "es": "Meses de cosecha"}, "value": null}
+    {"label": {"en": "Drying capacity per batch", "es": "Capacidad de secado por tanda"}, "value": null}
   ],
   "producers": [],
   "gallery": [

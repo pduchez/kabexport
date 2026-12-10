@@ -396,7 +396,7 @@ def body(key, c, lang, url, crumbs, url_of, founder_url, visits_html=""):
     figures = f"""<section class="block">
   <div class="wrap">
     <div class="sec-head"><div class="eyebrow">{t["figures_eyebrow"]}</div><h2>{t["figures_title"]}</h2><p>{t["figures_lede"]}</p></div>
-    <div class="figs">{"".join(figs)}</div>
+    <div class="figs{" figs-3" if len(figs) % 4 and not len(figs) % 3 else ""}">{"".join(figs)}</div>
   </div>
 </section>"""
 
