@@ -51,6 +51,7 @@ PAGES = {
     "contact": ("/es/contacto/", "/contact/"),
     "thanks": ("/es/gracias/", "/thanks/"),
     "founder": ("/es/pedro-pablo-duchez-meyer/", "/pedro-pablo-duchez-meyer/"),
+    "el-salto": ("/es/productores/finca-el-salto/", "/producers/finca-el-salto/"),
 }
 
 # Perfil del director: datos para que los buscadores relacionen su nombre con esta página.
@@ -91,7 +92,7 @@ T = {
                   "honey": "Miel", "vanilla": "Vainilla", "producers": "Productores", "about": "Nosotros",
                   "sustainability": "Sostenibilidad", "quality": "Calidad", "export": "Exportación",
                   "contact": "Contacto", "thanks": "Gracias",
-                  "founder": "Pedro Pablo Duchez Meyer"},
+                  "founder": "Pedro Pablo Duchez Meyer", "el-salto": "Finca El Salto"},
         "soon": "Próximamente",
         "skip": "Saltar al contenido",
         "menu": "Abrir menú",
@@ -115,7 +116,7 @@ T = {
                   "honey": "Honey", "vanilla": "Vanilla", "producers": "Producers", "about": "About",
                   "sustainability": "Sustainability", "quality": "Quality", "export": "Export",
                   "contact": "Contact", "thanks": "Thank you",
-                  "founder": "Pedro Pablo Duchez Meyer"},
+                  "founder": "Pedro Pablo Duchez Meyer", "el-salto": "Finca El Salto"},
         "soon": "Coming soon",
         "skip": "Skip to content",
         "menu": "Open menu",
@@ -244,7 +245,7 @@ def parent_of(key):
     """Página madre en las migas de pan."""
     if key in PRODUCT_KEYS:
         return "products"
-    if key in COMMUNITIES:
+    if key in COMMUNITIES or key == "el-salto":
         return "producers"
     return None
 
